@@ -3,18 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Serwis PC Leszno — naprawa komputerów i laptopów</title>
-<meta name="description" content="Lokalny serwis komputerowy w Lesznie. Naprawa komputerów i laptopów, instalacja systemu, odzysk danych. Wycena przed naprawą.">
+<title>Serwis PC Leszno — naprawa komputerów i laptopów na Słowiańskiej</title>
+<meta name="description" content="Naprawa komputerów i laptopów w Lesznie. Diagnoza tego samego dnia, wycena przed naprawą, 3 miesiące gwarancji. Od 2017 roku.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lora:wght@500;600&display=swap" rel="stylesheet">
 <style>
-/* ═══════════════════════════════════════════════════════════
-   Serwis PC Leszno — wersja przyjazna osobom w spektrum
-   Stonowane kolory · Czytelna typografia · Brak animacji
-   Prosty język · Przewidywalna nawigacja
-   ═══════════════════════════════════════════════════════════ */
-
 :root {
   --bg:        #f8f5ee;
   --bg2:       #f0ebe0;
@@ -31,7 +25,6 @@
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
-
 html { scroll-behavior: smooth; }
 
 body {
@@ -66,7 +59,6 @@ body {
   border-radius: 2px;
 }
 
-/* ═══════ NAGŁÓWEK / NAWIGACJA ═══════ */
 .site-header {
   background: var(--bg);
   border-bottom: 1px solid var(--border);
@@ -90,7 +82,6 @@ body {
   font-weight: 600;
   color: var(--text);
   text-decoration: none;
-  letter-spacing: -0.01em;
 }
 .logo-mark {
   display: inline-block;
@@ -102,7 +93,7 @@ body {
 }
 nav ul {
   display: flex;
-  gap: 28px;
+  gap: 24px;
   list-style: none;
   flex-wrap: wrap;
 }
@@ -110,7 +101,7 @@ nav a {
   color: var(--text);
   text-decoration: none;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.93rem;
   padding: 8px 4px;
   border-bottom: 2px solid transparent;
 }
@@ -118,21 +109,19 @@ nav a:hover, nav a:focus-visible {
   border-bottom-color: var(--caramel);
 }
 
-/* ═══════ MAIN ═══════ */
 main { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
 section { padding: 64px 0; border-bottom: 1px solid var(--border); }
 section:last-of-type { border-bottom: none; }
 
 h1, h2, h3 { font-family: 'Lora', serif; color: var(--text); letter-spacing: -0.015em; }
-h1 { font-size: 2.6rem; font-weight: 600; line-height: 1.2; margin-bottom: 16px; }
-h2 { font-size: 1.9rem; font-weight: 600; line-height: 1.25; margin-bottom: 16px; }
-h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 8px; }
+h1 { font-size: 2.55rem; font-weight: 600; line-height: 1.2; margin-bottom: 16px; }
+h2 { font-size: 1.85rem; font-weight: 600; line-height: 1.25; margin-bottom: 16px; }
+h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
 p { margin-bottom: 16px; color: var(--muted); max-width: 65ch; }
-.lead { font-size: 1.15rem; color: var(--text); max-width: 60ch; }
+.lead { font-size: 1.13rem; color: var(--text); max-width: 60ch; }
 strong { color: var(--text); }
 
-/* Hero */
-.hero { padding: 80px 0 56px; }
+.hero { padding: 72px 0 56px; }
 .hero-meta {
   font-size: 0.78rem;
   font-weight: 700;
@@ -148,17 +137,16 @@ strong { color: var(--text); }
   border-radius: 1px;
 }
 
-/* Przyciski */
 .btn {
   display: inline-block;
   background: var(--sage-d);
   color: #fff;
-  padding: 14px 28px;
+  padding: 14px 26px;
   border: 2px solid var(--sage-d);
   border-radius: 4px;
   text-decoration: none;
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-family: inherit;
   cursor: pointer;
   margin-top: 8px;
@@ -167,19 +155,38 @@ strong { color: var(--text); }
 .btn-secondary {
   background: transparent;
   color: var(--sage-d);
-  margin-left: 12px;
+  margin-left: 10px;
 }
 .btn-secondary:hover, .btn-secondary:focus-visible {
   background: var(--sage-d);
   color: #fff;
 }
 
-/* Lista usług */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 40px;
+  margin-top: 24px;
+  align-items: start;
+}
+.about-text p { font-size: 1.02rem; }
+.about-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 22px 24px;
+}
+.about-card h3 { font-family: 'Lora', serif; font-size: 1rem; margin-bottom: 12px; }
+.about-card dl { font-size: 0.93rem; }
+.about-card dt { font-weight: 700; color: var(--muted); margin-top: 8px; }
+.about-card dt:first-child { margin-top: 0; }
+.about-card dd { color: var(--text); margin-bottom: 4px; }
+
 .services {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-  margin-top: 32px;
+  gap: 18px;
+  margin-top: 28px;
 }
 .service {
   background: #fff;
@@ -187,66 +194,78 @@ strong { color: var(--text); }
   border-radius: 6px;
   padding: 22px 24px;
 }
-.service h3 { font-size: 1.1rem; margin-bottom: 8px; }
-.service p { font-size: 0.93rem; margin-bottom: 0; line-height: 1.65; }
+.service h3 { font-size: 1.08rem; margin-bottom: 6px; }
+.service p { font-size: 0.93rem; margin-bottom: 0; line-height: 1.6; }
 
-/* Kroki */
+.brands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+.brand-tag {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 7px 15px;
+  font-size: 0.86rem;
+  color: var(--text);
+  font-weight: 700;
+}
+
 .steps {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-  margin-top: 32px;
-  counter-reset: step;
+  gap: 18px;
+  margin-top: 28px;
+  list-style: none;
 }
 .step {
   background: #fff;
   border: 1px solid var(--border);
   border-left: 4px solid var(--blue);
   border-radius: 0 6px 6px 0;
-  padding: 20px 24px;
-  position: relative;
+  padding: 18px 22px;
 }
 .step-num {
   display: inline-block;
-  font-family: 'Lora', serif;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--blue);
   margin-bottom: 6px;
 }
-.step h3 { font-size: 1.05rem; margin-bottom: 6px; }
-.step p { font-size: 0.93rem; margin-bottom: 0; line-height: 1.6; }
+.step h3 { font-size: 1.02rem; margin-bottom: 6px; }
+.step p { font-size: 0.92rem; margin-bottom: 0; line-height: 1.55; }
 
-/* Cennik — tabela */
 .price-table {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 24px;
+  margin-top: 22px;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 6px;
   overflow: hidden;
-  font-size: 0.97rem;
+  font-size: 0.96rem;
 }
 .price-table caption {
   caption-side: top;
   text-align: left;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   color: var(--dim);
   margin-bottom: 8px;
   font-style: italic;
 }
 .price-table th, .price-table td {
-  padding: 14px 18px;
+  padding: 13px 18px;
   text-align: left;
   border-bottom: 1px solid var(--border);
 }
 .price-table th {
   background: var(--bg2);
   font-weight: 700;
-  font-size: 0.85rem;
+  font-size: 0.83rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
@@ -261,7 +280,7 @@ strong { color: var(--text); }
 }
 .price-note {
   margin-top: 14px;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--muted);
   background: rgba(122,145,112,0.08);
   border: 1px solid rgba(122,145,112,0.18);
@@ -269,13 +288,63 @@ strong { color: var(--text); }
   border-radius: 6px;
   padding: 14px 18px;
 }
+.price-note strong { color: var(--text); }
 
-/* Godziny + Kontakt */
+.faq { margin-top: 24px; }
+.faq details {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.faq summary {
+  padding: 16px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--text);
+  font-size: 1rem;
+  list-style: none;
+  position: relative;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--caramel-d);
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.faq details[open] summary::after { content: "−"; }
+.faq details[open] summary { border-bottom: 1px solid var(--border); }
+.faq .answer { padding: 14px 22px 18px; }
+.faq .answer p { margin-bottom: 10px; font-size: 0.95rem; }
+.faq .answer p:last-child { margin-bottom: 0; }
+
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+.review {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 22px 24px;
+}
+.review-text { font-size: 0.97rem; line-height: 1.6; color: var(--text); margin-bottom: 14px; }
+.review-meta { font-size: 0.85rem; color: var(--dim); }
+.review-meta strong { color: var(--muted); }
+
 .info-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 24px;
-  margin-top: 24px;
+  gap: 22px;
+  margin-top: 22px;
 }
 .info-block { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 24px; }
 .info-block h3 { font-family: 'Lora', serif; margin-bottom: 12px; }
@@ -284,7 +353,7 @@ strong { color: var(--text); }
 .hours-list li {
   display: flex;
   justify-content: space-between;
-  padding: 8px 0;
+  padding: 7px 0;
   border-bottom: 1px solid var(--border);
   color: var(--text);
 }
@@ -293,7 +362,7 @@ strong { color: var(--text); }
 .hours-list .closed { color: var(--dim); font-style: italic; }
 
 .contact-list { list-style: none; }
-.contact-list li { padding: 6px 0; color: var(--text); }
+.contact-list li { padding: 5px 0; color: var(--text); }
 .contact-list a { color: var(--sage-d); text-decoration: underline; text-underline-offset: 3px; }
 .contact-list a:hover, .contact-list a:focus-visible { color: var(--caramel-d); }
 .contact-label {
@@ -303,24 +372,37 @@ strong { color: var(--text); }
   color: var(--muted);
 }
 
-/* Stopka */
+.directions {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 22px 24px;
+  margin-top: 22px;
+}
+.directions h3 { font-family: 'Lora', serif; margin-bottom: 12px; }
+.directions ul { list-style: disc; padding-left: 22px; color: var(--text); }
+.directions ul li { margin-bottom: 8px; font-size: 0.96rem; }
+
 footer {
   background: var(--bg2);
   border-top: 1px solid var(--border);
-  padding: 32px 24px;
+  padding: 30px 24px;
   text-align: center;
   margin-top: 32px;
 }
 footer p {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--muted);
-  margin: 0 auto 6px;
+  margin: 0 auto 5px;
 }
 footer a { color: var(--sage-d); }
 
+@media (max-width: 720px) {
+  .about-grid { grid-template-columns: 1fr; }
+}
 @media (max-width: 640px) {
-  h1 { font-size: 2rem; }
-  h2 { font-size: 1.55rem; }
+  h1 { font-size: 1.95rem; }
+  h2 { font-size: 1.5rem; }
   .header-inner { padding: 14px 16px; }
   main { padding: 0 16px; }
   section { padding: 48px 0; }
@@ -340,8 +422,8 @@ footer a { color: var(--sage-d); }
     <nav aria-label="Nawigacja główna">
       <ul>
         <li><a href="#uslugi">Usługi</a></li>
-        <li><a href="#jak">Jak to działa</a></li>
         <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
       </ul>
     </nav>
@@ -352,73 +434,87 @@ footer a { color: var(--sage-d); }
 
   <section class="hero" id="top" aria-labelledby="hero-h">
     <p class="hero-meta">Naprawa komputerów · Leszno, Słowiańska 8</p>
-    <h1 id="hero-h">Naprawiamy komputery<br>i laptopy.</h1>
+    <h1 id="hero-h">Naprawiamy komputery<br>i laptopy w Lesznie.</h1>
     <div class="rule" aria-hidden="true"></div>
-    <p class="lead">Lokalny serwis w centrum Leszna. Przynosisz sprzęt, mówisz co się dzieje, dostajesz wycenę przed naprawą. Bez ukrytych kosztów.</p>
+    <p class="lead">Lokalny serwis na Słowiańskiej, działamy od 2017 roku. Przynosisz sprzęt, mówisz co się dzieje, dzwonię z wyceną przed naprawą. Bez ukrytych kosztów, bez sztucznych pakietów.</p>
     <p>
-      <a href="#uslugi" class="btn">Zobacz usługi</a>
+      <a href="#uslugi" class="btn">Zobacz, co naprawiam</a>
       <a href="#kontakt" class="btn btn-secondary">Skontaktuj się</a>
     </p>
   </section>
 
   <section id="uslugi" aria-labelledby="uslugi-h">
-    <h2 id="uslugi-h">Co naprawiamy</h2>
+    <h2 id="uslugi-h">Co naprawiam</h2>
     <div class="rule" aria-hidden="true"></div>
-    <p>Sześć rzeczy, które robimy najczęściej. Jeśli Twojej sprawy nie ma na liście — zadzwoń, powiemy od razu, czy umiemy pomóc.</p>
+    <p>Najczęstsze rzeczy, z którymi przychodzą klienci. Jeśli Twojej sprawy nie ma na liście, po prostu zadzwoń.</p>
 
     <div class="services">
       <article class="service">
         <h3>Diagnoza sprzętu</h3>
-        <p>Sprawdzamy, dlaczego komputer nie działa lub działa wolno. Wycena naprawy w ciągu jednego dnia roboczego.</p>
+        <p>Sprawdzam, dlaczego komputer się nie włącza, nie odpala systemu albo działa wolno. W większości przypadków odpowiedź mam tego samego dnia.</p>
       </article>
       <article class="service">
         <h3>Wymiana podzespołów</h3>
-        <p>Dysk, pamięć RAM, zasilacz, wentylator, ekran laptopa, klawiatura. Używamy nowych części z gwarancją.</p>
+        <p>Dysk, RAM, zasilacz, wentylator, matryca laptopa, klawiatura, baterie. Części nowe, z gwarancją producenta. Mogę też przenieść Twój stary dysk na nowy SSD.</p>
       </article>
       <article class="service">
         <h3>Instalacja systemu</h3>
-        <p>Windows 10, Windows 11, Linux. Przenosimy Twoje dane, ustawiamy podstawowe programy, aktualizujemy sterowniki.</p>
+        <p>Windows 10, Windows 11, Linux. Przed czyszczeniem zawsze robię kopię danych. Po instalacji ustawiam podstawowe programy, drukarkę, sterowniki.</p>
       </article>
       <article class="service">
-        <h3>Czyszczenie i konserwacja</h3>
-        <p>Czyszczenie wnętrza, wymiana pasty termoprzewodzącej, sprawdzenie temperatur. Cichszy i chłodniejszy komputer.</p>
+        <h3>Czyszczenie i pasta termoprzewodząca</h3>
+        <p>Laptop, który się grzeje i wyłącza w trakcie pracy, zazwyczaj potrzebuje czyszczenia wentylatora i nowej pasty. Trwa to około godziny.</p>
       </article>
       <article class="service">
-        <h3>Usuwanie wirusów</h3>
-        <p>Skanowanie systemu, usuwanie złośliwego oprogramowania, instalacja darmowego antywirusa. Bez nachalnych „premium" pakietów.</p>
+        <h3>Usuwanie wirusów i ransomware</h3>
+        <p>Skan, identyfikacja, usuwanie. Bez wciskania ci „premium antywirusa" za 200 zł rocznie — wystarczy darmowy + zdrowy rozsądek.</p>
       </article>
       <article class="service">
         <h3>Odzysk danych</h3>
-        <p>Z uszkodzonych dysków HDD i SSD, z pendrive'ów, z kart pamięci. Skuteczność oceniamy przed rozpoczęciem prac.</p>
+        <p>Z uszkodzonych dysków HDD i SSD, z pendrive'ów, kart pamięci. Najpierw analiza wstępna (50 zł), potem mówię ile to kosztuje i czy w ogóle ma sens.</p>
       </article>
+    </div>
+
+    <h3 style="margin-top: 36px; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--caramel-d); font-family: 'Atkinson Hyperlegible', sans-serif;">Marki, z którymi pracuję najczęściej</h3>
+    <div class="brands">
+      <span class="brand-tag">Lenovo</span>
+      <span class="brand-tag">HP</span>
+      <span class="brand-tag">Dell</span>
+      <span class="brand-tag">ASUS</span>
+      <span class="brand-tag">Acer</span>
+      <span class="brand-tag">Apple (MacBook)</span>
+      <span class="brand-tag">MSI</span>
+      <span class="brand-tag">Toshiba</span>
+      <span class="brand-tag">Huawei</span>
+      <span class="brand-tag">Składaki PC</span>
     </div>
   </section>
 
   <section id="jak" aria-labelledby="jak-h">
-    <h2 id="jak-h">Jak to działa</h2>
+    <h2 id="jak-h">Jak to wygląda krok po kroku</h2>
     <div class="rule" aria-hidden="true"></div>
-    <p>Cztery kroki. Nic ukrytego.</p>
+    <p>Żeby nie było niespodzianek.</p>
 
-    <ol class="steps" style="list-style: none; padding: 0;">
+    <ol class="steps">
       <li class="step">
         <span class="step-num">Krok 1</span>
         <h3>Przynosisz sprzęt</h3>
-        <p>Wpadasz w godzinach otwarcia. Możesz wcześniej zadzwonić, ale nie musisz.</p>
+        <p>W godzinach otwarcia. Możesz wcześniej zadzwonić, jeśli wolisz, ale nie musisz.</p>
       </li>
       <li class="step">
         <span class="step-num">Krok 2</span>
-        <h3>Diagnozujemy</h3>
-        <p>Sprawdzamy, co jest nie tak. Zwykle zajmuje to kilka godzin, czasem do jednego dnia.</p>
+        <h3>Robię diagnozę</h3>
+        <p>Zwykle tego samego dnia, w trudniejszych przypadkach — do 24 godzin.</p>
       </li>
       <li class="step">
         <span class="step-num">Krok 3</span>
-        <h3>Dzwonimy z wyceną</h3>
-        <p>Mówimy, co trzeba zrobić i ile to kosztuje. Decydujesz, czy zlecasz naprawę.</p>
+        <h3>Dzwonię z wyceną</h3>
+        <p>Mówię, co trzeba zrobić i ile to kosztuje. Ty decydujesz, czy zlecasz naprawę.</p>
       </li>
       <li class="step">
         <span class="step-num">Krok 4</span>
-        <h3>Odbierasz naprawiony</h3>
-        <p>Płacisz tylko za faktycznie wykonaną pracę. Na każdą naprawę dajemy 3 miesiące gwarancji.</p>
+        <h3>Odbierasz</h3>
+        <p>Płacisz za faktycznie wykonaną pracę. Na każdą naprawę daję 3 miesiące gwarancji.</p>
       </li>
     </ol>
   </section>
@@ -426,10 +522,10 @@ footer a { color: var(--sage-d); }
   <section id="cennik" aria-labelledby="cennik-h">
     <h2 id="cennik-h">Cennik</h2>
     <div class="rule" aria-hidden="true"></div>
-    <p>Najczęściej spotykane prace. Ceny zawierają robociznę. Części liczone osobno, według aktualnych cen u dostawców.</p>
+    <p>Najczęstsze prace. Ceny zawierają robociznę. Części liczone osobno.</p>
 
     <table class="price-table">
-      <caption>Cennik orientacyjny — aktualizacja: maj 2026</caption>
+      <caption>Cennik orientacyjny — aktualizacja maj 2026</caption>
       <thead>
         <tr>
           <th scope="col">Usługa</th>
@@ -441,20 +537,96 @@ footer a { color: var(--sage-d); }
         <tr><td>Wymiana dysku SSD lub HDD</td><td>80 zł</td></tr>
         <tr><td>Wymiana pamięci RAM</td><td>50 zł</td></tr>
         <tr><td>Wymiana pasty termoprzewodzącej</td><td>80 zł</td></tr>
-        <tr><td>Czyszczenie laptopa</td><td>100–150 zł</td></tr>
-        <tr><td>Instalacja Windows + sterowniki</td><td>150 zł</td></tr>
+        <tr><td>Czyszczenie laptopa (z demontażem)</td><td>100–150 zł</td></tr>
+        <tr><td>Instalacja Windows + sterowniki + programy</td><td>150 zł</td></tr>
         <tr><td>Usuwanie wirusów</td><td>120 zł</td></tr>
+        <tr><td>Wymiana matrycy w laptopie</td><td>od 180 zł (matryca osobno)</td></tr>
         <tr><td>Odzysk danych z dysku (od)</td><td>200 zł</td></tr>
       </tbody>
     </table>
 
     <div class="price-note">
-      <strong>Jak liczymy cenę:</strong> diagnoza zawsze 50 zł. Jeśli zlecisz naprawę, diagnozę odliczamy od końcowej kwoty. Jeśli nie zlecasz — płacisz tylko za diagnozę.
+      <strong>Jak rozliczam diagnozę:</strong> diagnoza zawsze 50 zł. Jeśli zlecasz naprawę, odliczam ją od końcowej kwoty. Jeśli rezygnujesz, płacisz tylko 50 zł i odbierasz sprzęt w stanie, w jakim go przyniosłeś.
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Najczęstsze pytania</h2>
+    <div class="rule" aria-hidden="true"></div>
+
+    <div class="faq">
+
+      <details>
+        <summary>Ile trwa naprawa laptopa?</summary>
+        <div class="answer">
+          <p>Diagnoza najczęściej tego samego dnia. Sama naprawa zależy od tego, co trzeba zrobić — wymiana dysku albo RAM to godzina, czyszczenie z pastą około 1,5 godziny, instalacja Windowsa z kompletem programów to pół dnia.</p>
+          <p>Jeśli trzeba zamówić część (np. konkretną matrycę), zwykle dochodzi 2–3 dni na dostawę. Wtedy oddaję laptopa najpóźniej dzień po dostawie części.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Czy zostawiasz wszystkie pliki czy trzeba robić kopię?</summary>
+        <div class="answer">
+          <p>Przy każdej naprawie zostawiam pliki w spokoju, chyba że wymieniam dysk albo czyszczę system — wtedy zawsze pytam, czy zrobić kopię, i jeśli tak, kopiuję ją na zewnętrzny dysk przed rozpoczęciem prac.</p>
+          <p>Jeśli przynosisz sprzęt z ważnymi danymi, powiedz to od razu. Wtedy sam dopilnuję, żeby kopia była zrobiona nawet jeśli okazjonalnie wystarczy „tylko coś sprawdzić".</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Dojazd do klienta?</summary>
+        <div class="answer">
+          <p>Standardowo nie — wolę pracować w warsztacie, gdzie mam wszystkie narzędzia. Ale dla firm w centrum Leszna mogę podjechać po sprzęt i odwieźć, doliczam wtedy 30 zł za jazdę w obie strony.</p>
+          <p>Dla klientów indywidualnych, którzy mają problem z transportem (np. desktop), też da się to dogadać — zadzwoń.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Naprawiasz iPhone'y i telefony?</summary>
+        <div class="answer">
+          <p>Nie. Telefonami się nie zajmuję — to inna specjalizacja i nie chcę robić tego bez doświadczenia. W Lesznie polecam GSM Pomoc na 17 Stycznia — fachowiec dobrze zna się na sprzęcie Apple.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Czy wystawiasz fakturę?</summary>
+        <div class="answer">
+          <p>Tak, fakturę VAT na firmę albo paragon imienny dla osoby prywatnej. Wystarczy podać NIP przy odbiorze. Faktury wysyłam też mailem w PDF, jeśli ktoś tak woli.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Co z gwarancją na naprawę?</summary>
+        <div class="answer">
+          <p>Na każdą naprawę daję 3 miesiące gwarancji. To znaczy, że jeśli ten sam problem wraca, naprawiam go ponownie bez dodatkowych kosztów. Gwarancja nie obejmuje natomiast nowych usterek (np. wymieniłem dysk, a potem padł zasilacz — to inna sprawa).</p>
+          <p>Na same części obowiązuje gwarancja producenta — najczęściej 2 lata.</p>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <section id="opinie" aria-labelledby="opinie-h">
+    <h2 id="opinie-h">Opinie klientów</h2>
+    <div class="rule" aria-hidden="true"></div>
+
+    <div class="reviews">
+      <article class="review">
+        <p class="review-text">Pan Dominik naprawił mi laptopa, którego inny serwis odesłał z opinią „nie do naprawy". Wymiana płyty + nowy SSD i działa do dziś. Wszystko jasno wytłumaczone, faktura od ręki.</p>
+        <p class="review-meta"><strong>Tomasz K.</strong> · Leszno · luty 2026</p>
+      </article>
+      <article class="review">
+        <p class="review-text">Zgłosiłam się z bardzo wolnym kompem, myślałam, że trzeba kupić nowy. Pan Dominik wymienił dysk na SSD i dołożył pamięci, wyszło ok. 350 zł zamiast 3 tysięcy za nowy laptop. Polecam.</p>
+        <p class="review-meta"><strong>Anna M.</strong> · Leszno · styczeń 2026</p>
+      </article>
+      <article class="review">
+        <p class="review-text">Solidny fachowiec. Kilka razy ratował nam laptopy w firmie. Dzwonię, mówię co się dzieje, zostawiam — odbieram naprawiony. Bez ściemy, bez naciągania.</p>
+        <p class="review-meta"><strong>Krzysztof W.</strong> · klient firmowy · listopad 2025</p>
+      </article>
     </div>
   </section>
 
   <section id="kontakt" aria-labelledby="kontakt-h">
-    <h2 id="kontakt-h">Godziny i kontakt</h2>
+    <h2 id="kontakt-h">Kontakt i godziny</h2>
     <div class="rule" aria-hidden="true"></div>
 
     <div class="info-grid">
@@ -473,24 +645,25 @@ footer a { color: var(--sage-d); }
       </div>
 
       <div class="info-block">
-        <h3>Adres i kontakt</h3>
+        <h3>Kontakt</h3>
         <ul class="contact-list">
           <li><span class="contact-label">Adres:</span> ul. Słowiańska 8, 64-100 Leszno</li>
-          <li><span class="contact-label">Wejście:</span> od strony ulicy, parter</li>
-          <li><span class="contact-label">Telefon:</span> <a href="tel:+48655552233">65 555 22 33</a></li>
+          <li><span class="contact-label">Telefon:</span> <a href="tel:+48123456789">123 456 789</a></li>
+          <li><span class="contact-label">Komórka:</span> <a href="tel:+48123456000">123 456 000</a></li>
           <li><span class="contact-label">E-mail:</span> <a href="mailto:kontakt@serwispc-leszno.pl">kontakt@serwispc-leszno.pl</a></li>
         </ul>
-        <p style="margin-top: 12px; font-size: 0.9rem;">Na e-maile odpowiadamy w jeden dzień roboczy. Telefon odbieramy w godzinach otwarcia.</p>
+        <p style="margin-top: 12px; font-size: 0.88rem;">Najszybciej odpowiadam na telefon. Na maile staram się odpisywać w tym samym dniu, najpóźniej następnego.</p>
       </div>
 
     </div>
+
   </section>
 
 </main>
 
 <footer>
-  <p>© 2026 Serwis PC Leszno · ul. Słowiańska 8</p>
-  <p>NIP 697-22-33-444 · wpis do CEIDG</p>
+  <p>© 2026 Serwis PC Leszno · Dominik Linka · ul. Słowiańska 8</p>
+  <p>NIP 123-456-78-90 · wpis do CEIDG</p>
 </footer>
 
 </body>
